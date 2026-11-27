@@ -6,6 +6,12 @@ Simulare un random walk su sfera quadridimensionale per ricostruire il rumore di
 
 g++ -std::c++23 mainGrid4.cpp grid4.cpp function.cpp surface.cpp -Ofast -ltbb
 
+sudo "$(which python)" -m cubicsphere params*.dat --estimate-spectrum
+
+sudo "$(which python)" -m cubicsphere params*.dat --init shell --max-step 20 --cache-dir /data01/trondini/cubic-sphere/cache
+
+sudo nohup					  --init shell --cache-dir > run*.log 2>&1 &
+
 ## Idea
 
 Il giroscopio ha del rumore che porta a una fallace orientazione.

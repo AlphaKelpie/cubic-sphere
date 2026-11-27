@@ -3,6 +3,8 @@ a.exe
 utils.hpp.gch
 *.out
 *.o
+*.log
 .venv/
 cubicsphere.egg-info/
 cubicsphere/__pycache__/
+cubicsphere/__init__.pyc
